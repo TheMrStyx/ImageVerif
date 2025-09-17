@@ -37,7 +37,7 @@ The goal of this project is to provide a secure pipeline that verifies the authe
 
 ---
 
-## 📂 Repository Structure (suggested)  
+## Repository Structure
 
 
 ├── local_tool/ # PyQt6 app for key management and decryption
